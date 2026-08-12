@@ -2,4 +2,5 @@ Dispositivo movil: Iphone 14pro max
 computadora: Lenovo
 JavaScript: Programacion 
 MySQL :  Base de datos
-
+Haskell
+Git
