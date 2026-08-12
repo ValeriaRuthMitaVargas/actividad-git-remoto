@@ -1,2 +1,3 @@
-Dispositivo movil
-computadora
+Dispositivo movil: Iphone 14pro max
+computadora: Lenovo
+JavaScript: Programacion 
